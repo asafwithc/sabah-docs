@@ -6,57 +6,47 @@
   <meta name="color-scheme" content="light dark">
   <title>Terms of Use · Sabah</title>
   <style>
-:root {
-  --bg: #fbf8f2;
-  --text: #2b2a27;
-  --muted: #6b665c;
-  --accent: #9a7428;
-  --rule: #e7dfcf;
-}
+:root { --bg: #fbf8f2; --text: #2b2a27; --muted: #6b665c; --accent: #9a7428; --rule: #e7dfcf; }
 @media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #03110f;
-    --text: #f1eadb;
-    --muted: #a9a293;
-    --accent: #e8c47f;
-    --rule: #1d2e2a;
-  }
+  :root { --bg: #03110f; --text: #f1eadb; --muted: #a9a293; --accent: #e8c47f; --rule: #1d2e2a; }
 }
 * { box-sizing: border-box; }
 body {
-  margin: 0;
-  padding: 32px 20px 64px;
-  background: var(--bg);
-  color: var(--text);
+  margin: 0; padding: 32px 20px 64px; background: var(--bg); color: var(--text);
   font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   -webkit-text-size-adjust: 100%;
 }
+[dir="rtl"] body { font-family: -apple-system, "Geeza Pro", "Noto Naskh Arabic", Tahoma, sans-serif; line-height: 1.85; }
 main { max-width: 720px; margin: 0 auto; }
-.brand {
-  font-family: Georgia, "Times New Roman", serif;
-  letter-spacing: 0.08em;
-  text-transform: lowercase;
-  color: var(--accent);
-  font-size: 20px;
-  text-decoration: none;
-}
-h1 { font-size: 32px; line-height: 1.2; margin: 24px 0 4px; }
+.brand { font-family: Georgia, "Times New Roman", serif; letter-spacing: 0.08em; color: var(--accent); font-size: 20px; text-decoration: none; }
+h1 { font-size: 32px; line-height: 1.25; margin: 24px 0 4px; }
 h2 { font-size: 21px; margin: 36px 0 8px; padding-top: 20px; border-top: 1px solid var(--rule); }
-.updated { color: var(--muted); font-size: 14px; margin: 0 0 24px; }
+.updated, .note { color: var(--muted); font-size: 14px; }
+.updated { margin: 0 0 24px; }
+.note { margin-top: 40px; }
 a { color: var(--accent); }
-ul { padding-left: 22px; }
+ul { padding-inline-start: 22px; }
 li { margin-bottom: 6px; }
 footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
-footer a { margin-right: 16px; }
-</style>
+footer a { margin-inline-end: 16px; }
+.langs { float: inline-end; display: flex; gap: 4px; margin-top: 2px; }
+.langs button {
+  font: inherit; font-size: 14px; color: var(--muted); background: none; cursor: pointer;
+  border: 1px solid var(--rule); border-radius: 999px; padding: 2px 12px;
+}
+.langs button[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); }
+.langs button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  </style>
 </head>
 <body>
 <main>
-  <a class="brand" href="index.html">sabah</a>
-  <h1>Terms of Use</h1>
+  <nav class="langs" aria-label="Language" hidden><button type="button" data-lang="en" lang="en">English</button><button type="button" data-lang="tr" lang="tr">Türkçe</button><button type="button" data-lang="ar" lang="ar">العربية</button></nav>
+  <a class="brand" href="index.html" data-page="index.html">sabah</a>
+  <article lang="en" dir="ltr">
+    <h1>Terms of Use</h1>
   <p class="updated">Effective 5 December 2026</p>
 
-  <p>These terms apply when you download or use Sabah, the iOS app for prayer times, the Qibla direction and daily Quran verses. By using Sabah you agree to them and to the <a href="privacy_policy.html">Privacy Policy</a>. If you don't agree, please don't use the app.</p>
+  <p>These terms apply when you download or use Sabah, the iOS app for prayer times, the Qibla direction and daily Quran verses. By using Sabah you agree to them and to the <a href="privacy_policy.html" data-page="privacy_policy.html">Privacy Policy</a>. If you don't agree, please don't use the app.</p>
 
   <h2>Apple's standard terms</h2>
   <p>Sabah is licensed to you, not sold, under Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Licensed Application End User License Agreement</a> (the "Standard EULA"). These terms add to the Standard EULA. If the two conflict, these terms apply, except where the Standard EULA's terms in favour of Apple must take precedence.</p>
@@ -93,11 +83,141 @@ footer a { margin-right: 16px; }
 
   <h2>Contact</h2>
   <p>Questions about these terms: <a href="mailto:asafemin06@gmail.com">asafemin06@gmail.com</a></p>
+    <footer>
+      <a href="terms_of_use.html" data-page="terms_of_use.html">Terms of Use</a>
+      <a href="privacy_policy.html" data-page="privacy_policy.html">Privacy Policy</a>
+    </footer>
+  </article>
+  <article lang="tr" dir="ltr" hidden>
+    <h1>Kullanım Koşulları</h1>
+<p class="updated">Yürürlük tarihi: 5 Aralık 2026</p>
 
-  <footer>
-    <a href="terms_of_use.html">Terms of Use</a>
-    <a href="privacy_policy.html">Privacy Policy</a>
-  </footer>
+<p>Bu koşullar, namaz vakitleri, kıble yönü ve günlük Kur'an ayetleri için geliştirilen iOS uygulaması Sabah'ı indirdiğinizde veya kullandığınızda geçerlidir. Sabah'ı kullanarak bu koşulları ve <a href="privacy_policy.html" data-page="privacy_policy.html">Gizlilik Politikası</a>'nı kabul etmiş olursunuz. Kabul etmiyorsanız lütfen uygulamayı kullanmayın.</p>
+
+<h2>Apple'ın standart koşulları</h2>
+<p>Sabah size satılmaz; Apple'ın <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Lisanslı Uygulama Son Kullanıcı Lisans Sözleşmesi</a> ("Standart EULA") kapsamında lisanslanır. Bu koşullar Standart EULA'ya ek olarak uygulanır. İkisi çeliştiğinde, Standart EULA'nın Apple lehine olan ve öncelikli olması gereken hükümleri dışında bu koşullar geçerlidir.</p>
+
+<h2>Namaz vakitleri, kıble ve ayetler</h2>
+<ul>
+  <li>Namaz vakitleri iPhone'unuzda, şehrinize ve seçtiğiniz hesaplama yöntemine göre hesaplanır. Farklı yöntemler ve yerel kurumlar farklı vakitler verebilir. Kesin vakitlerin önemli olduğu durumlarda lütfen yerel caminize veya dini kuruma danışın.</li>
+  <li>Kıble yönü iPhone'unuzun pusulasını kullanır; pusula mıknatıslardan, metal nesnelerden ve kalibrasyondan etkilenebilir. Gösterilen yönü yol gösterici olarak kabul edin.</li>
+  <li>Kur'an ayetleri yerleşik kaynaklardan gösterilir; mealler Kur'an'ın kendisi değil, anlamının yorumudur. Bir hata fark ederseniz lütfen aşağıdaki adresten bize bildirin.</li>
+  <li>Hatırlatmalar yerel bildirimlerdir. iPhone ayarlarınıza, Odak modlarına ve pil durumuna bağlıdır; gecikebilir veya gösterilmeyebilir.</li>
+</ul>
+
+<h2>Sabah Premium</h2>
+<ul>
+  <li>Sabah Premium, isteğe bağlı ve otomatik olarak yenilenen bir aboneliktir. Her planın fiyatı ve süresi, satın almadan önce uygulamada gösterilir.</li>
+  <li>Ödeme, satın alma işlemini onayladığınızda Apple Hesabınızdan tahsil edilir.</li>
+  <li>Otomatik yenileme, mevcut dönemin bitiminden en az 24 saat önce kapatılmadıkça abonelik otomatik olarak yenilenir. Yenileme ücreti, mevcut dönemin bitiminden önceki 24 saat içinde, size bir değişiklik bildirilmediyse aynı fiyattan hesabınızdan tahsil edilir.</li>
+  <li>Ücretsiz deneme sunulursa, abonelik satın aldığınızda denemenin kullanılmayan kısmı sona erer.</li>
+  <li>Aboneliğinizi App Store hesap ayarlarınızdan yönetebilir veya iptal edebilirsiniz. İptal etmek bir sonraki yenilemeyi durdurur; ödediğiniz dönemin sonuna kadar Premium'u kullanmaya devam edersiniz.</li>
+  <li>İadeler Apple tarafından, kendi politikalarına göre yapılır. İade talebinizi <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> adresinden iletebilirsiniz.</li>
+</ul>
+
+<h2>Sabah'ın kullanımı</h2>
+<p>Sabah'ı kişisel ve ticari olmayan amaçlarla kullanabilirsiniz. Lütfen uygulamayı kopyalamayın, değiştirmeyin, yeniden satmayın, tersine mühendislik uygulamayın, kötüye kullanmayın ve aboneliği atlatmaya çalışmayın. Uygulamanın tasarımı, metinleri, simgeleri ve kodu bize veya lisans verenlerimize aittir. Kur'an metninin kendisi kimseye ait değildir.</p>
+
+<h2>Garanti verilmemesi</h2>
+<p>Sabah "olduğu gibi" ve "mevcut haliyle" sunulur. Uygulamayı doğru ve çalışır durumda tutmak için çalışıyoruz; ancak her zaman hatasız ve kesintisiz olacağını ya da konumunuza veya mezhebinize tam olarak uyacağını taahhüt etmiyoruz. Yasaların izin verdiği ölçüde, bu koşullarda belirtilmeyen tüm garantileri reddederiz.</p>
+
+<h2>Sorumluluğun sınırlandırılması</h2>
+<p>Yasaların izin verdiği ölçüde, Sabah'ı kullanmanızdan doğan dolaylı, arızi veya sonuç olarak ortaya çıkan zararlardan (kaçırılan veya yanlış zamanlanan namazlar ya da hatırlatmalar dahil) sorumlu değiliz. Herhangi bir talep için toplam sorumluluğumuz, talepten önceki 12 ay içinde Sabah için ödediğiniz tutarla sınırlıdır. Bu koşulların hiçbir hükmü, tüketici hukukundan doğan ve sınırlandırılamayan haklarınızı kısıtlamaz.</p>
+
+<h2>Değişiklikler</h2>
+<p>Uygulamayı ve bu koşulları güncelleyebiliriz. Koşullar değişirse yeni sürüm, yeni yürürlük tarihiyle birlikte bu adreste yayımlanır. Bundan sonra Sabah'ı kullanmaya devam etmeniz, güncellenmiş koşulları kabul ettiğiniz anlamına gelir.</p>
+
+<h2>İletişim</h2>
+<p>Bu koşullarla ilgili sorularınız için: <a href="mailto:asafemin06@gmail.com">asafemin06@gmail.com</a></p>
+
+<p class="note">Bu metin İngilizce sürümün çevirisidir. Aralarında bir fark olması durumunda İngilizce sürüm esas alınır.</p>
+    <footer>
+      <a href="terms_of_use.html" data-page="terms_of_use.html">Kullanım Koşulları</a>
+      <a href="privacy_policy.html" data-page="privacy_policy.html">Gizlilik Politikası</a>
+    </footer>
+  </article>
+  <article lang="ar" dir="rtl" hidden>
+    <h1>شروط الاستخدام</h1>
+<p class="updated">تاريخ السريان: 5 ديسمبر 2026</p>
+
+<p>تسري هذه الشروط عند تنزيل Sabah أو استخدامه، وهو تطبيق iOS لمواقيت الصلاة واتجاه القبلة والآيات القرآنية اليومية. وباستخدامك Sabah فإنك توافق على هذه الشروط وعلى <a href="privacy_policy.html" data-page="privacy_policy.html">سياسة الخصوصية</a>. وإن لم توافق عليها، فيُرجى عدم استخدام التطبيق.</p>
+
+<h2>شروط Apple القياسية</h2>
+<p>يُرخَّص لك Sabah ولا يُباع، بموجب <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">اتفاقية ترخيص المستخدم النهائي للتطبيقات المرخّصة</a> من Apple («اتفاقية الترخيص القياسية»). وتُضاف هذه الشروط إلى اتفاقية الترخيص القياسية، وفي حال التعارض بينهما تسري هذه الشروط، باستثناء أحكام اتفاقية الترخيص القياسية التي تكون لصالح Apple ويجب أن تكون لها الأولوية.</p>
+
+<h2>مواقيت الصلاة والقبلة والآيات</h2>
+<ul>
+  <li>تُحسب مواقيت الصلاة على جهاز iPhone بناءً على مدينتك وطريقة الحساب التي تختارها. وقد تختلف المواقيت باختلاف طرق الحساب والجهات المحلية، لذا يُرجى الرجوع إلى المسجد أو الجهة الدينية في منطقتك عندما تكون دقة المواقيت مهمة.</li>
+  <li>يعتمد اتجاه القبلة على بوصلة جهاز iPhone، وقد تتأثر بالمغناطيس والأجسام المعدنية والمعايرة، فاعتبره دليلًا إرشاديًا.</li>
+  <li>تُعرض الآيات القرآنية من مصادر معتمدة، والترجمات بيان لمعانيها وليست القرآن نفسه. وإذا لاحظت أي خطأ، فيُرجى إبلاغنا على العنوان أدناه.</li>
+  <li>التذكيرات إشعارات محلية تعتمد على إعدادات جهاز iPhone وأوضاع التركيز وحالة البطارية، وقد تتأخر أو لا تظهر.</li>
+</ul>
+
+<h2>Sabah Premium</h2>
+<ul>
+  <li>Sabah Premium اشتراك اختياري يتجدد تلقائيًا، ويُعرض سعر كل خطة ومدتها في التطبيق قبل الشراء.</li>
+  <li>يُخصم المبلغ من حساب Apple الخاص بك عند تأكيد الشراء.</li>
+  <li>يتجدد الاشتراك تلقائيًا ما لم توقف التجديد التلقائي قبل 24 ساعة على الأقل من نهاية الفترة الحالية. ويُخصم مبلغ التجديد من حسابك خلال الساعات الأربع والعشرين السابقة لنهاية الفترة الحالية، بالسعر نفسه ما لم تُبلَّغ بتغييره.</li>
+  <li>إذا عُرضت فترة تجربة مجانية، فإن أي جزء غير مستخدم منها ينتهي عند شراء اشتراك.</li>
+  <li>يمكنك إدارة اشتراكك أو إلغاؤه من إعدادات حسابك في App Store. ويوقف الإلغاء التجديد التالي، وتظل تتمتع بـ Premium حتى نهاية الفترة التي دفعت مقابلها.</li>
+  <li>تتولى Apple طلبات استرداد المبالغ وفق سياساتها، ويمكنك تقديم طلب الاسترداد عبر <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</li>
+</ul>
+
+<h2>استخدام Sabah</h2>
+<p>يمكنك استخدام Sabah لأغراضك الشخصية غير التجارية. ويُرجى عدم نسخ التطبيق أو تعديله أو إعادة بيعه أو إجراء هندسة عكسية له، أو إساءة استخدامه، أو محاولة التحايل على الاشتراك. وتصميم التطبيق ونصوصه وأيقوناته وشيفرته ملك لنا أو للجهات المرخِّصة لنا، أما نص القرآن الكريم نفسه فليس ملكًا لأحد.</p>
+
+<h2>إخلاء المسؤولية عن الضمان</h2>
+<p>يُقدَّم Sabah «كما هو» و«حسب توفره». نعمل على إبقائه دقيقًا وعاملًا، لكننا لا نضمن أن يكون دائمًا خاليًا من الأخطاء أو دون انقطاع، أو مطابقًا تمامًا لموقعك أو لمذهبك. وإلى الحد الذي يسمح به القانون، نخلي مسؤوليتنا عن جميع الضمانات غير المنصوص عليها في هذه الشروط.</p>
+
+<h2>حدود المسؤولية</h2>
+<p>إلى الحد الذي يسمح به القانون، لا نتحمل المسؤولية عن الخسائر غير المباشرة أو العرضية أو التبعية الناشئة عن استخدامك Sabah، بما في ذلك الصلوات أو التذكيرات الفائتة أو التي جاءت في غير وقتها. وتقتصر مسؤوليتنا الإجمالية عن أي مطالبة على المبلغ الذي دفعته مقابل Sabah خلال الأشهر الاثني عشر السابقة للمطالبة. ولا يحدّ أي شيء في هذه الشروط من الحقوق التي يمنحك إياها قانون حماية المستهلك والتي لا يجوز استبعادها.</p>
+
+<h2>التغييرات</h2>
+<p>قد نُحدّث التطبيق وهذه الشروط. وإذا تغيّرت الشروط، فستُنشر النسخة الجديدة على هذا العنوان مع تاريخ سريان جديد. ومواصلتك استخدام Sabah بعد ذلك تعني قبولك للشروط المحدّثة.</p>
+
+<h2>التواصل</h2>
+<p>للأسئلة المتعلقة بهذه الشروط: <a href="mailto:asafemin06@gmail.com">asafemin06@gmail.com</a></p>
+
+<p class="note">هذا النص ترجمة للنسخة الإنجليزية، وفي حال وجود أي اختلاف بينهما تُعتمد النسخة الإنجليزية.</p>
+    <footer>
+      <a href="terms_of_use.html" data-page="terms_of_use.html">شروط الاستخدام</a>
+      <a href="privacy_policy.html" data-page="privacy_policy.html">سياسة الخصوصية</a>
+    </footer>
+  </article>
 </main>
+<script type="application/json" id="titles">{"en": "Terms of Use · Sabah", "tr": "Kullanım Koşulları · Sabah", "ar": "شروط الاستخدام · Sabah"}</script>
+<script>
+(function () {
+  var supported = ["en", "tr", "ar"];
+  var arts = document.querySelectorAll("article[lang]");
+  var buttons = document.querySelectorAll(".langs button");
+  var titles = JSON.parse(document.getElementById("titles").textContent);
+  function show(code, remember) {
+    arts.forEach(function (a) { a.hidden = a.lang !== code; });
+    buttons.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.lang === code)); });
+    document.documentElement.lang = code;
+    document.title = titles[code];
+    if (remember) {
+      var url = new URL(location.href);
+      url.searchParams.set("lang", code);
+      history.replaceState(null, "", url);
+    }
+    document.querySelectorAll("a[data-page]").forEach(function (a) { a.href = a.dataset.page + "?lang=" + code; });
+  }
+  function pick() {
+    var asked = (new URLSearchParams(location.search).get("lang") || "").slice(0, 2).toLowerCase();
+    if (supported.indexOf(asked) >= 0) return asked;
+    var langs = navigator.languages || [navigator.language || ""];
+    for (var i = 0; i < langs.length; i++) {
+      var l = (langs[i] || "").slice(0, 2).toLowerCase();
+      if (supported.indexOf(l) >= 0) return l;
+    }
+    return "en";
+  }
+  buttons.forEach(function (b) { b.addEventListener("click", function () { show(b.dataset.lang, true); }); });
+  document.querySelector(".langs").hidden = false;
+  show(pick(), false);
+})();
+</script>
 </body>
 </html>

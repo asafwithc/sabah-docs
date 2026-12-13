@@ -6,54 +6,44 @@
   <meta name="color-scheme" content="light dark">
   <title>Privacy Policy · Sabah</title>
   <style>
-:root {
-  --bg: #fbf8f2;
-  --text: #2b2a27;
-  --muted: #6b665c;
-  --accent: #9a7428;
-  --rule: #e7dfcf;
-}
+:root { --bg: #fbf8f2; --text: #2b2a27; --muted: #6b665c; --accent: #9a7428; --rule: #e7dfcf; }
 @media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #03110f;
-    --text: #f1eadb;
-    --muted: #a9a293;
-    --accent: #e8c47f;
-    --rule: #1d2e2a;
-  }
+  :root { --bg: #03110f; --text: #f1eadb; --muted: #a9a293; --accent: #e8c47f; --rule: #1d2e2a; }
 }
 * { box-sizing: border-box; }
 body {
-  margin: 0;
-  padding: 32px 20px 64px;
-  background: var(--bg);
-  color: var(--text);
+  margin: 0; padding: 32px 20px 64px; background: var(--bg); color: var(--text);
   font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   -webkit-text-size-adjust: 100%;
 }
+[dir="rtl"] body { font-family: -apple-system, "Geeza Pro", "Noto Naskh Arabic", Tahoma, sans-serif; line-height: 1.85; }
 main { max-width: 720px; margin: 0 auto; }
-.brand {
-  font-family: Georgia, "Times New Roman", serif;
-  letter-spacing: 0.08em;
-  text-transform: lowercase;
-  color: var(--accent);
-  font-size: 20px;
-  text-decoration: none;
-}
-h1 { font-size: 32px; line-height: 1.2; margin: 24px 0 4px; }
+.brand { font-family: Georgia, "Times New Roman", serif; letter-spacing: 0.08em; color: var(--accent); font-size: 20px; text-decoration: none; }
+h1 { font-size: 32px; line-height: 1.25; margin: 24px 0 4px; }
 h2 { font-size: 21px; margin: 36px 0 8px; padding-top: 20px; border-top: 1px solid var(--rule); }
-.updated { color: var(--muted); font-size: 14px; margin: 0 0 24px; }
+.updated, .note { color: var(--muted); font-size: 14px; }
+.updated { margin: 0 0 24px; }
+.note { margin-top: 40px; }
 a { color: var(--accent); }
-ul { padding-left: 22px; }
+ul { padding-inline-start: 22px; }
 li { margin-bottom: 6px; }
 footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
-footer a { margin-right: 16px; }
-</style>
+footer a { margin-inline-end: 16px; }
+.langs { float: inline-end; display: flex; gap: 4px; margin-top: 2px; }
+.langs button {
+  font: inherit; font-size: 14px; color: var(--muted); background: none; cursor: pointer;
+  border: 1px solid var(--rule); border-radius: 999px; padding: 2px 12px;
+}
+.langs button[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); }
+.langs button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  </style>
 </head>
 <body>
 <main>
-  <a class="brand" href="index.html">sabah</a>
-  <h1>Privacy Policy</h1>
+  <nav class="langs" aria-label="Language" hidden><button type="button" data-lang="en" lang="en">English</button><button type="button" data-lang="tr" lang="tr">Türkçe</button><button type="button" data-lang="ar" lang="ar">العربية</button></nav>
+  <a class="brand" href="index.html" data-page="index.html">sabah</a>
+  <article lang="en" dir="ltr">
+    <h1>Privacy Policy</h1>
   <p class="updated">Effective 5 December 2026</p>
 
   <p>Sabah shows prayer times, the Qibla direction and daily Quran verses. It's built to know as little about you as possible. Sabah has no server and no account. What you tell the app stays on your iPhone, apart from the few things described below that Apple and our subscription provider need.</p>
@@ -114,11 +104,183 @@ footer a { margin-right: 16px; }
 
   <h2>Contact</h2>
   <p>Questions about privacy: <a href="mailto:asafemin06@gmail.com">asafemin06@gmail.com</a></p>
+    <footer>
+      <a href="terms_of_use.html" data-page="terms_of_use.html">Terms of Use</a>
+      <a href="privacy_policy.html" data-page="privacy_policy.html">Privacy Policy</a>
+    </footer>
+  </article>
+  <article lang="tr" dir="ltr" hidden>
+    <h1>Gizlilik Politikası</h1>
+<p class="updated">Yürürlük tarihi: 5 Aralık 2026</p>
 
-  <footer>
-    <a href="terms_of_use.html">Terms of Use</a>
-    <a href="privacy_policy.html">Privacy Policy</a>
-  </footer>
+<p>Sabah; namaz vakitlerini, kıble yönünü ve günlük Kur'an ayetlerini gösterir. Sizin hakkınızda mümkün olduğunca az şey bilecek şekilde tasarlanmıştır. Sabah'ın sunucusu yoktur ve hesap gerektirmez. Uygulamaya verdiğiniz bilgiler, Apple'ın ve abonelik sağlayıcımızın ihtiyaç duyduğu ve aşağıda açıklanan birkaç bilgi dışında iPhone'unuzda kalır.</p>
+
+<h2>iPhone'unuzda kalanlar</h2>
+<ul>
+  <li><strong>Adınız.</strong> Yalnızca hatırlatmalarda size hitap etmek için kullanılır. iPhone'unuzda saklanır ve hiçbir yere gönderilmez.</li>
+  <li><strong>Şehriniz ve namaz ayarlarınız.</strong> Şehriniz, hesaplama yöntemi, hatırlatma saatleri ve benzeri tercihleriniz iPhone'unuzda saklanır ve aynı cihazdaki Sabah widget'larıyla paylaşılır. Namaz vakitleri iPhone'unuzda hesaplanır.</li>
+  <li><strong>Ayet sorularına verdiğiniz cevaplar.</strong> Günlük ayetleri ayarlarken verdiğiniz cevaplar kaydedilmez ve hiçbir yere gönderilmez. Yalnızca bu cevaplardan çıkan ayet konuları, günde kaç ayet alacağınız ve ayetlerin başlama saati iPhone'unuzda saklanır.</li>
+  <li><strong>Hatırlatmalar.</strong> Namaz ve ayet hatırlatmaları iPhone'unuzda yerel bildirim olarak planlanır. Herhangi bir bildirim sunucusu kullanılmaz.</li>
+</ul>
+
+<h2>Konum</h2>
+<p>"Konumumu kullan" seçeneğini seçerseniz Sabah, şehrinizi bulmak için iOS'tan bir kez yaklaşık konumunuzu ister. Apple'ın konum ve harita hizmetleri (Apple Haritalar) bu konumu bir şehir adına çevirir ve haritayı gösterir; bu işlem <a href="https://www.apple.com/tr/legal/privacy/">Apple'ın Gizlilik Politikası</a>'na tabidir. Bunun yerine şehir ararsanız arama metniniz aynı amaçla Apple Haritalar'a gönderilir. Sabah yalnızca şehri ve koordinatlarını iPhone'unuzda saklar. Kıble pusulası cihaz üzerinde çalışır.</p>
+
+<h2>Abonelikler</h2>
+<p>Sabah Premium, App Store üzerinden satılan ve otomatik olarak yenilenen bir aboneliktir. Ödemeyi Apple yürütür. Sabah ödeme bilgilerinizi, adınızı veya Apple Hesabınızı hiçbir zaman görmez.</p>
+<p>Abonelik teklifini göstermek ve aboneliğinizin etkin olup olmadığını kontrol etmek için Sabah, <a href="https://superwall.com">Superwall</a> hizmetini kullanır. Superwall'a şunlar iletilir:</p>
+<ul>
+  <li>uygulamanın oluşturduğu, adınız, e-posta adresiniz veya Apple Hesabınızla ilişkili olmayan rastgele bir kimlik</li>
+  <li>Sabah'taki satın alma ve abonelik geçmişiniz</li>
+  <li>iPhone modeliniz, iOS sürümünüz, uygulama sürümü ve uygulamanın dili gibi temel cihaz ve uygulama bilgileri; ayrıca hangi teklif ekranlarının gösterildiği ve bunlara nasıl yanıt verdiğiniz</li>
+</ul>
+<p>Superwall bu bilgileri doğru teklifi göstermek ve aboneliğinizin çalışmaya devam etmesini sağlamak için kullanır. Bu bilgiler sizi başka şirketlerin uygulamalarında veya web sitelerinde takip etmek ya da reklam için kullanılmaz. Superwall'un bu verileri nasıl işlediği <a href="https://superwall.com/legal/privacy-policy">kendi gizlilik politikasında</a> açıklanmıştır.</p>
+
+<h2>Paylaşım ve puanlama</h2>
+<p>Bir ayeti paylaştığınızda Sabah, iPhone'unuzda bir görsel oluşturur ve iOS paylaşım ekranını açar. Sonrası seçtiğiniz uygulamaya bağlıdır. Sabah'ı puanlarsanız puanınız Apple'ın App Store penceresi üzerinden iletilir ve Sabah kimin puan verdiğini görmez.</p>
+
+<h2>Sabah'ın yapmadıkları</h2>
+<ul>
+  <li>Reklam amaçlı takip yapmaz; hiç reklam göstermez.</li>
+  <li>Kendine ait analiz veya çökme raporlama aracı kullanmaz.</li>
+  <li>Bilgilerinizi satmaz veya kiralamaz.</li>
+</ul>
+
+<h2>Verilerin saklanma süresi</h2>
+<ul>
+  <li><strong>iPhone'unuzda:</strong> adınız, şehriniz, ayarlarınız ve ayet tercihleriniz, siz bunları uygulamada değiştirene ya da Sabah'ı silene kadar saklanır. Planlanmış hatırlatmalar ayarlarınız her değiştiğinde yenilenir ve uygulamayı sildiğinizde kaldırılır.</li>
+  <li><strong>Apple'da:</strong> konum sorguları, şehir aramaları ve App Store satın alımları Apple'ın kendi politikalarına göre saklanır.</li>
+  <li><strong>Superwall'da:</strong> rastgele kimlik, satın alma geçmişi ve cihaz ve uygulama bilgileri, aboneliğiniz çalışmaya devam etsin diye Sabah Superwall'u kullandığı sürece saklanır; daha önce silinmesini isterseniz silinir. Sabah Superwall'u kullanmayı bırakırsa Superwall'dan bu verileri silmesini isteriz.</li>
+</ul>
+
+<h2>Verilerinizi silme ve onayınızı geri çekme</h2>
+<ul>
+  <li><strong>Konum:</strong> iOS Ayarlar'dan konum erişimini kapatın ve şehrinizi elle seçin. Sabah bundan sonra konumunuzu bir daha kullanmaz.</li>
+  <li><strong>Bildirimler:</strong> hatırlatmaları Sabah'tan veya iOS Ayarlar'dan kapatın.</li>
+  <li><strong>iPhone'unuzdaki her şey:</strong> Sabah'ı silin. Bu, widget'ların kullandığı veriler dahil olmak üzere uygulamanın cihazınızda sakladığı her şeyi kaldırır.</li>
+  <li><strong>Superwall'daki verileriniz:</strong> Sabah'ın Ayarlar ekranında gösterilen Destek kimliğini ekleyerek aşağıdaki adrese e-posta gönderin. Bu kimlik adınız veya e-posta adresinizle ilişkili olmadığından kaydınızı onunla buluruz. Superwall'dan bu kimlikle ilişkili her şeyi silmesini isteriz; silme işlemi 30 gün içinde tamamlanır. Silme işlemi aboneliği iptal etmez; aboneliği artık istemiyorsanız önce App Store hesap ayarlarınızdan iptal edin. Silme işleminden sonra Sabah'ı kullanmaya devam ederseniz satın alımlarınızı geri yüklemeniz gerekebilir.</li>
+  <li><strong>Abonelik:</strong> aboneliğinizi istediğiniz zaman App Store hesap ayarlarınızdan yönetebilir veya iptal edebilirsiniz.</li>
+</ul>
+<p>Superwall ile hiçbir şey paylaşmamak için aboneliğinizi iptal edin, verilerinizin silinmesini isteyin ve Sabah'ı silin. Uygulama her açıldığında Superwall'a bağlandığından bunu tamamen durdurmanın tek yolu uygulamayı silmektir.</p>
+
+<h2>Çocuklar</h2>
+<p>Sabah 13 yaşından küçük çocuklara yönelik değildir ve bilerek onlardan bilgi toplamaz.</p>
+
+<h2>Değişiklikler</h2>
+<p>Bu politika değişirse yeni sürüm, yeni yürürlük tarihiyle birlikte bu adreste yayımlanır.</p>
+
+<h2>İletişim</h2>
+<p>Gizlilikle ilgili sorularınız için: <a href="mailto:asafemin06@gmail.com">asafemin06@gmail.com</a></p>
+
+<p class="note">Bu metin İngilizce sürümün çevirisidir. Aralarında bir fark olması durumunda İngilizce sürüm esas alınır.</p>
+    <footer>
+      <a href="terms_of_use.html" data-page="terms_of_use.html">Kullanım Koşulları</a>
+      <a href="privacy_policy.html" data-page="privacy_policy.html">Gizlilik Politikası</a>
+    </footer>
+  </article>
+  <article lang="ar" dir="rtl" hidden>
+    <h1>سياسة الخصوصية</h1>
+<p class="updated">تاريخ السريان: 5 ديسمبر 2026</p>
+
+<p>يعرض تطبيق Sabah مواقيت الصلاة واتجاه القبلة وآيات يومية من القرآن الكريم، وقد صُمّم ليعرف عنك أقل قدر ممكن. ليس لتطبيق Sabah خادم، ولا يتطلب إنشاء حساب. ما تُدخله في التطبيق يبقى على جهاز iPhone الخاص بك، باستثناء القليل الموضَّح أدناه مما تحتاجه Apple ومزوّد الاشتراكات لدينا.</p>
+
+<h2>ما يبقى على جهاز iPhone</h2>
+<ul>
+  <li><strong>اسمك.</strong> يُستخدم فقط لمخاطبتك في التذكيرات، ويُحفظ على جهاز iPhone ولا يُرسَل إلى أي مكان.</li>
+  <li><strong>مدينتك وإعدادات الصلاة.</strong> تُحفظ مدينتك وطريقة الحساب وأوقات التذكير وما شابهها من خيارات على جهاز iPhone، وتُشارَك مع أدوات Sabah على الجهاز نفسه. وتُحسب مواقيت الصلاة على جهاز iPhone.</li>
+  <li><strong>إجاباتك عن أسئلة الآيات.</strong> لا تُحفظ الإجابات التي تقدّمها عند إعداد الآيات اليومية، ولا تُرسَل إلى أي مكان. ولا يُحفظ على جهاز iPhone إلا ما تؤدي إليه من موضوعات الآيات، وعدد الآيات التي تصلك يوميًا، ووقت بدئها.</li>
+  <li><strong>التذكيرات.</strong> تُجدوَل تذكيرات الصلاة والآيات على جهاز iPhone بوصفها إشعارات محلية، دون الاستعانة بأي خادم للإشعارات.</li>
+</ul>
+
+<h2>الموقع</h2>
+<p>إذا اخترت «استخدام موقعي»، يطلب Sabah من نظام iOS موقعك التقريبي مرة واحدة لتحديد مدينتك. وتحوّل خدمات الموقع والخرائط من Apple (خرائط Apple) هذا الموقع إلى اسم مدينة وتعرض الخريطة، وفقًا <a href="https://www.apple.com/legal/privacy/">لسياسة الخصوصية لدى Apple</a>. وإذا بحثت عن مدينة بدلًا من ذلك، يُرسَل نص البحث إلى خرائط Apple للغرض نفسه. لا يحتفظ Sabah إلا بالمدينة وإحداثياتها على جهاز iPhone. وتعمل بوصلة القبلة على الجهاز نفسه.</p>
+
+<h2>الاشتراكات</h2>
+<p>Sabah Premium اشتراك يتجدد تلقائيًا ويُباع عبر App Store. تتولى Apple عملية الدفع، ولا يطّلع Sabah أبدًا على بيانات الدفع أو اسمك أو حساب Apple الخاص بك.</p>
+<p>لعرض خيارات الاشتراك والتحقق من أن اشتراكك فعّال، يستخدم Sabah خدمة <a href="https://superwall.com">Superwall</a>، التي تتلقى ما يلي:</p>
+<ul>
+  <li>معرّفًا عشوائيًا ينشئه التطبيق، وهو غير مرتبط باسمك أو بريدك الإلكتروني أو حساب Apple الخاص بك</li>
+  <li>سجل مشترياتك واشتراكاتك في Sabah</li>
+  <li>معلومات أساسية عن الجهاز والتطبيق، مثل طراز iPhone وإصدار iOS وإصدار التطبيق ولغته، إضافةً إلى شاشات العروض التي ظهرت لك وكيفية تفاعلك معها</li>
+</ul>
+<p>تستخدم Superwall هذه المعلومات لعرض العرض المناسب ولضمان استمرار عمل اشتراكك. ولا تُستخدم لتتبعك عبر تطبيقات شركات أخرى أو مواقعها الإلكترونية، ولا لأغراض إعلانية. وتشرح <a href="https://superwall.com/legal/privacy-policy">سياسة الخصوصية الخاصة بـ Superwall</a> كيفية تعاملها مع هذه البيانات.</p>
+
+<h2>المشاركة والتقييم</h2>
+<p>عند مشاركة آية، ينشئ Sabah صورة على جهاز iPhone ويفتح نافذة المشاركة في iOS، وما يحدث بعد ذلك يعتمد على التطبيق الذي تختاره. وإذا قيّمت Sabah، يمر التقييم عبر نافذة App Store من Apple، ولا يعرف Sabah من قام بالتقييم.</p>
+
+<h2>ما لا يفعله Sabah</h2>
+<ul>
+  <li>لا تتبّع لأغراض إعلانية، ولا إعلانات على الإطلاق.</li>
+  <li>لا أدوات تحليلات أو تقارير أعطال خاصة به.</li>
+  <li>لا بيع لمعلوماتك ولا تأجير لها.</li>
+</ul>
+
+<h2>مدة الاحتفاظ بالبيانات</h2>
+<ul>
+  <li><strong>على جهاز iPhone:</strong> يبقى اسمك ومدينتك وإعداداتك واختياراتك للآيات حتى تغيّرها في التطبيق أو تحذف Sabah. وتُستبدل التذكيرات المجدولة كلما تغيّرت إعداداتك، وتُزال عند حذف التطبيق.</li>
+  <li><strong>لدى Apple:</strong> تُحفظ عمليات تحديد الموقع والبحث عن المدن ومشتريات App Store وفق سياسات Apple الخاصة.</li>
+  <li><strong>لدى Superwall:</strong> يُحتفظ بالمعرّف العشوائي وسجل المشتريات ومعلومات الجهاز والتطبيق طوال مدة استخدام Sabah لخدمة Superwall، حتى يستمر اشتراكك في العمل، ما لم تطلب حذفها قبل ذلك. وإذا توقف Sabah عن استخدام Superwall، فسنطلب من Superwall حذفها.</li>
+</ul>
+
+<h2>حذف بياناتك وسحب موافقتك</h2>
+<ul>
+  <li><strong>الموقع:</strong> أوقف الوصول إلى الموقع من إعدادات iOS واختر مدينتك يدويًا، وعندها لن يستخدم Sabah موقعك مرة أخرى.</li>
+  <li><strong>الإشعارات:</strong> أوقف التذكيرات من داخل Sabah أو من إعدادات iOS.</li>
+  <li><strong>كل ما على جهاز iPhone:</strong> احذف Sabah، فيؤدي ذلك إلى إزالة كل ما خزّنه على جهازك، بما في ذلك البيانات التي تستخدمها أدواته.</li>
+  <li><strong>بياناتك لدى Superwall:</strong> راسلنا على العنوان أدناه مع ذكر «معرّف الدعم» الظاهر في إعدادات Sabah. فهذا المعرّف هو وسيلتنا للعثور على سجلك، لأنه غير مرتبط باسمك أو بريدك الإلكتروني. سنطلب من Superwall محو كل ما يرتبط بهذا المعرّف، ويكتمل المحو خلال 30 يومًا. لا يؤدي المحو إلى إلغاء الاشتراك، لذا ألغِه أولًا من إعدادات حسابك في App Store إن لم تعد ترغب فيه. وبعد المحو، قد تحتاج إلى استعادة مشترياتك إن واصلت استخدام Sabah.</li>
+  <li><strong>الاشتراك:</strong> يمكنك إدارته أو إلغاؤه في أي وقت من إعدادات حسابك في App Store.</li>
+</ul>
+<p>للتوقف عن مشاركة أي شيء مع Superwall، ألغِ أي اشتراك، واطلب منا محو بياناتك، واحذف Sabah. فالتطبيق يتصل بـ Superwall كلما فُتح، ولذلك فإن حذفه هو الطريقة الوحيدة لإيقاف ذلك تمامًا.</p>
+
+<h2>الأطفال</h2>
+<p>تطبيق Sabah غير موجّه للأطفال دون سن 13 عامًا، ولا يجمع عن علم أي معلومات منهم.</p>
+
+<h2>التغييرات</h2>
+<p>إذا تغيّرت هذه السياسة، فستُنشر النسخة الجديدة على هذا العنوان مع تاريخ سريان جديد.</p>
+
+<h2>التواصل</h2>
+<p>للأسئلة المتعلقة بالخصوصية: <a href="mailto:asafemin06@gmail.com">asafemin06@gmail.com</a></p>
+
+<p class="note">هذا النص ترجمة للنسخة الإنجليزية، وفي حال وجود أي اختلاف بينهما تُعتمد النسخة الإنجليزية.</p>
+    <footer>
+      <a href="terms_of_use.html" data-page="terms_of_use.html">شروط الاستخدام</a>
+      <a href="privacy_policy.html" data-page="privacy_policy.html">سياسة الخصوصية</a>
+    </footer>
+  </article>
 </main>
+<script type="application/json" id="titles">{"en": "Privacy Policy · Sabah", "tr": "Gizlilik Politikası · Sabah", "ar": "سياسة الخصوصية · Sabah"}</script>
+<script>
+(function () {
+  var supported = ["en", "tr", "ar"];
+  var arts = document.querySelectorAll("article[lang]");
+  var buttons = document.querySelectorAll(".langs button");
+  var titles = JSON.parse(document.getElementById("titles").textContent);
+  function show(code, remember) {
+    arts.forEach(function (a) { a.hidden = a.lang !== code; });
+    buttons.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.lang === code)); });
+    document.documentElement.lang = code;
+    document.title = titles[code];
+    if (remember) {
+      var url = new URL(location.href);
+      url.searchParams.set("lang", code);
+      history.replaceState(null, "", url);
+    }
+    document.querySelectorAll("a[data-page]").forEach(function (a) { a.href = a.dataset.page + "?lang=" + code; });
+  }
+  function pick() {
+    var asked = (new URLSearchParams(location.search).get("lang") || "").slice(0, 2).toLowerCase();
+    if (supported.indexOf(asked) >= 0) return asked;
+    var langs = navigator.languages || [navigator.language || ""];
+    for (var i = 0; i < langs.length; i++) {
+      var l = (langs[i] || "").slice(0, 2).toLowerCase();
+      if (supported.indexOf(l) >= 0) return l;
+    }
+    return "en";
+  }
+  buttons.forEach(function (b) { b.addEventListener("click", function () { show(b.dataset.lang, true); }); });
+  document.querySelector(".langs").hidden = false;
+  show(pick(), false);
+})();
+</script>
 </body>
 </html>
